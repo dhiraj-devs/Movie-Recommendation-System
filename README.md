@@ -102,13 +102,6 @@ recommend('Avatar')
 
 ---
 
-## 👨‍💻 Author
-
-**Meet Darji**
-Aspiring Data Analyst / Data Scientist
-
----
-
 ## ⭐ Conclusion
 
 This project demonstrates how **Natural Language Processing (NLP)** and **Machine Learning concepts** can be used to build a real-world recommendation system.
